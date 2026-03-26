@@ -1,28 +1,47 @@
 {
   "Global": {
-    "By Type": {
-      "Sub-Normothermic Perfusion (20–34°C)": {},
-      "Warm or Normothermic Perfusion (35–37°C)": {}
+    "By Training Type": {
+      "Maintenance Strategy & Frameworks": {
+        "RCM (Reliability Centered Maintenance)": {},
+        "Preventive Maintenance Planning": {},
+        "Asset Performance Management (APM)": {},
+        "Maintenance Planning & Scheduling": {}
+      },
+      "Predictive Maintenance & Condition Monitoring": {
+        "Vibration Analysis": {},
+        "Thermography": {},
+        "Ultrasound Testing": {},
+        "Motor Current Analysis": {},
+        "Oil Analysis & Fluid Diagnostics": {}
+      },
+      "Equipment-Specific Technical Training": {
+        "Bearings": {},
+        "Pumps & Motors": {},
+        "Gearboxes": {},
+        "Precision Alignment & Balancing": {}
+      },
+      "Lubrication Management Training": {
+        "Lubrication Fundamentals": {},
+        "Contamination Control": {},
+        "Advanced Lubrication Techniques": {},
+        "Lubrication Program Management": {}
+      }
     },
-    "By Organ Type": {
-      "Liver": {},
-      "Heart": {},
-      "Lung": {},
-      "Kidney": {},
-      "Others (Pancreas, Small bowel / Intestine, Composite Tissues / Limb Perfusion (emerging use cases))": {}
+    "By Delivery Mode": {
+      "ILT – Instructor-Led Training": {},
+      "Blended Learning (ILT + Digital)": {},
+      "VILT – Virtual Instructor-Led Training": {},
+      "E-learning – Electronic / Async": {}
     },
-    "Application / Use Case": {
-      "Organ Preservation": {},
-      "Viability Assessment": {},
-      "Physiologic Transport": {},
-      "Reconditioning Marginal Organs": {},
-      "Others (Research Use / Protocol development)": {}
-    },
-    "By End User": {
-      "Hospitals & Clinics": {},
-      "Specialty Clinic/Centers": {},
-      "Transplant Centers": {},
-      "Others (Research Institutes/Centers, Organ Procurement Organizations, etc.)": {}
+    "By Industry": {
+      "Oil & Gas": {},
+      "Energy & Power": {},
+      "Mining": {},
+      "Food & Beverage": {},
+      "Cement & Metals": {},
+      "Automotive & Transportation": {},
+      "Pulp & Paper": {},
+      "Others (Aerospace & Defense, Chemicals & Petrochemicals, etc.)": {}
     },
     "By Region": {
       "North America": {
@@ -39,18 +58,18 @@
         "Rest of Europe": {}
       },
       "Asia Pacific": {
-        "China": {},
         "India": {},
+        "China": {},
         "Japan": {},
-        "South Korea": {},
         "ASEAN": {},
+        "South Korea": {},
         "Australia": {},
         "Rest of Asia Pacific": {}
       },
       "Latin America": {
         "Brazil": {},
-        "Argentina": {},
         "Mexico": {},
+        "Argentina": {},
         "Rest of Latin America": {}
       },
       "Middle East & Africa": {

@@ -261,7 +261,8 @@ export function EnhancedFilterPanel() {
 
   return (
     <div className="bg-white rounded-lg shadow-sm p-2.5 space-y-2">
-      {/* Data Type Selection */}
+      {/* Data Type Selection - only show if volume data exists */}
+      {data?.metadata?.has_volume && (
       <div>
         <label className="text-xs font-medium text-black uppercase">
           Data Type
@@ -289,6 +290,7 @@ export function EnhancedFilterPanel() {
           </button>
         </div>
       </div>
+      )}
 
       {/* View Mode */}
       <div>

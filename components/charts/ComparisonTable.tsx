@@ -26,8 +26,8 @@ export function ComparisonTable({ title, height = 600 }: ComparisonTableProps) {
     // Filter data
     const filtered = filterData(dataset, filters)
 
-    // Get the selected year (use base year or middle of range)
-    const year = filters.yearRange[0] + Math.floor((filters.yearRange[1] - filters.yearRange[0]) / 2)
+    // Get the selected year (use first year of range)
+    const year = filters.yearRange[0]
     const startYear = filters.yearRange[0]
     const endYear = filters.yearRange[1]
 
